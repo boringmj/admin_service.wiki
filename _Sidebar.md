@@ -10,6 +10,6 @@
 ### 前台接口
 [应用绑定用户库](前台接口_应用绑定用户库)
 ### 应用接口
-### 签名鉴权
+### 加密协议
 ### 常见问题
 [状态码详解](https://github.com/boringmj/admin_service/blob/master/%E7%8A%B6%E6%80%81%E7%A0%81%E8%AF%A6%E8%A7%A3.txt)
